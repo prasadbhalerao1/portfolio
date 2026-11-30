@@ -28,3 +28,4 @@ dist-ssr
 
 # Raw photo drop folder (may contain location data)
 temp/
+resume/

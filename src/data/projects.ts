@@ -30,6 +30,21 @@ export const projects: Project[] = [
     year: "2026",
   },
   {
+    slug: "relay",
+    title: "Relay",
+    tagline: "Handover platform that keeps work moving when people leave. Third place at CodersInPune Hackathon.",
+    points: [
+      "Finds what each person owns and rebuilds their context from GitHub, Linear and Notion, with cited evidence",
+      "Multi-tenant PostgreSQL with row-level security and pgvector; WorkOS sign-in",
+      "Reviewed, audited handovers: the AI proposes, people decide",
+    ],
+    stack: ["Next.js", "FastAPI", "PostgreSQL", "pgvector", "WorkOS", "Gemini"],
+    repo: gh("CodersInPune"),
+    live: "https://midnight-ciphers.cv",
+    context: "CodersInPune Hackathon · 3rd of 1000+ teams · Nov 2026",
+    year: "2026",
+  },
+  {
     slug: "waypoint",
     title: "WayPoint",
     tagline: "Mental-health companion for college students, built for Smart India Hackathon 2025.",

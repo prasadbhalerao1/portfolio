@@ -12,7 +12,7 @@ import { cn } from "@/lib/utils";
 
 const TITLE = "Hackathons, leadership & certificates · Prasad Bhalerao";
 const DESCRIPTION =
-  "Prasad Bhalerao's hackathons and certificates: Top 3 at CodersInPune Hackathon, Hackers Occupied Pune 2026 winner, Logic Loop finalist, SIH 2026, ISRO Bharatiya Antariksh Hackathon, Google Solution Challenge. Vice President of Gotham AI; organiser of TraceRoute and GameCraft at JSPM's RSCOE.";
+  "Prasad Bhalerao's hackathons and certificates: 3rd place at CodersInPune Hackathon, Hackers Occupied Pune 2026 winner, Logic Loop finalist, SIH 2026, ISRO Bharatiya Antariksh Hackathon, Google Solution Challenge. Vice President of Gotham AI; organiser of TraceRoute and GameCraft at JSPM's RSCOE.";
 
 // Structured data: hackathons/events as Event, certificates as credentials on the Person.
 const jsonLd = {

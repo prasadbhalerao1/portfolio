@@ -116,13 +116,14 @@ export const entries: Entry[] = [
     date: "2026-11-20",
     when: "Nov 2026",
     type: "hackathon",
-    result: "Top 3",
-    photos: ["/events/coders-in-pune-2026-1.jpg"],
-    summary: "Top 3 of 1000+ teams across three rounds. Built Relay, a handover SaaS that rebuilds what a departing owner knew from GitHub, Linear and Notion.",
+    result: "3rd place",
+    photos: ["/events/coders-in-pune-2026-1.jpg", "/events/coders-in-pune-2026-sakal.jpg"],
+    summary: "Third place of 1000+ teams; the top 50 reached the final round. Built Relay, a handover SaaS that rebuilds what a departing owner knew from GitHub, Linear and Notion.",
     points: [
       "Next.js, FastAPI and PostgreSQL with pgvector; row-level security for every workspace",
       "Audited, human-approved handovers: the AI proposes, people decide",
-      "Result covered in the Sakal newspaper",
+      "Top three teams won paid internship, incubation and product-development offers, and recommendation letters",
+      "Covered in the Sakal newspaper",
     ],
     links: [
       { label: "Source", url: gh("CodersInPune") },
@@ -415,7 +416,7 @@ export const certImage = (slug: string) => `/certs/${slug}.jpg`;
 export const certThumb = (slug: string) => `/certs/thumb/${slug}.jpg`;
 
 /** True for outcomes worth highlighting (wins, finals, selections). */
-export const isHighlight = (result?: string) => !!result && /^(winner|finalist|selected|top \d)/i.test(result);
+export const isHighlight = (result?: string) => !!result && /^(winner|finalist|selected|top \d|\d(st|nd|rd|th) place)/i.test(result);
 
 /** Certificate first, then event photos; thumb is used in lists, src in the lightbox. */
 export const entryMedia = (e: Entry): { src: string; thumb: string; alt: string }[] => [

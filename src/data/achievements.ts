@@ -93,16 +93,51 @@ export const entries: Entry[] = [
 
   // Hackathons
   {
+    slug: "hack404-2026",
+    title: "Hack404",
+    org: "haX.baby · online",
+    date: "2026-11-30",
+    when: "29–30 Nov 2026",
+    type: "hackathon",
+    summary: "24-hour online hackathon with 15,000+ registrations: build a 404 page. We built Hollow Mile, a drivable 3D haunted town where every broken URL is a road.",
+    points: [
+      "Real HTTP 404 on every unknown path; a car radio tunes to your URL and offers a working route home",
+      "TypeScript and Three.js, 86 unit tests, Lighthouse mobile 95 / 100 / 100 / 100",
+    ],
+    links: [
+      { label: "Source", url: gh("mile-404") },
+      { label: "Live", url: "https://midnight-cipher.cv" },
+    ],
+  },
+  {
+    slug: "coders-in-pune-2026",
+    title: "CodersInPune Hackathon",
+    org: "Coders in Pune",
+    date: "2026-11-20",
+    when: "Nov 2026",
+    type: "hackathon",
+    result: "Top 3",
+    summary: "Top 3 of 1000+ teams across three rounds. Built Relay, a handover SaaS that rebuilds what a departing owner knew from GitHub, Linear and Notion.",
+    points: [
+      "Next.js, FastAPI and PostgreSQL with pgvector; row-level security for every workspace",
+      "Audited, human-approved handovers: the AI proposes, people decide",
+      "Result covered in the Sakal newspaper",
+    ],
+    links: [
+      { label: "Source", url: gh("CodersInPune") },
+      { label: "Live", url: "https://midnight-ciphers.cv" },
+    ],
+  },
+  {
     slug: "promptwars-kick-to-tech-2026",
     title: "PromptWars × Kick To Tech",
     org: "Google for Developers · Hack2skill · at JSPM University, Pune",
     date: "2026-10-28",
     when: "28 Oct 2026",
     type: "hackathon",
-    summary: "One-day vibe-coding hackathon. Built and deployed TRACE, a multi-agent hiring platform, with Google Antigravity.",
+    summary: "One-day vibe-coding hackathon.",
     cert: "promptwars-kick-to-tech-2026",
     original: "/certs/originals/promptwars-kick-to-tech-2026.pdf",
-    links: [{ label: "TRACE", url: gh("TRACE") }],
   },
   {
     slug: "innovate-4-impact-2026",
@@ -379,7 +414,7 @@ export const certImage = (slug: string) => `/certs/${slug}.jpg`;
 export const certThumb = (slug: string) => `/certs/thumb/${slug}.jpg`;
 
 /** True for outcomes worth highlighting (wins, finals, selections). */
-export const isHighlight = (result?: string) => !!result && /^(winner|finalist|selected)/i.test(result);
+export const isHighlight = (result?: string) => !!result && /^(winner|finalist|selected|top \d)/i.test(result);
 
 /** Certificate first, then event photos; thumb is used in lists, src in the lightbox. */
 export const entryMedia = (e: Entry): { src: string; thumb: string; alt: string }[] => [

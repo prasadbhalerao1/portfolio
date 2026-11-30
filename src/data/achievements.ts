@@ -117,6 +117,7 @@ export const entries: Entry[] = [
     when: "Nov 2026",
     type: "hackathon",
     result: "Top 3",
+    photos: ["/events/coders-in-pune-2026-1.jpg"],
     summary: "Top 3 of 1000+ teams across three rounds. Built Relay, a handover SaaS that rebuilds what a departing owner knew from GitHub, Linear and Notion.",
     points: [
       "Next.js, FastAPI and PostgreSQL with pgvector; row-level security for every workspace",

@@ -55,7 +55,10 @@ const jsonLd = {
             ? [{ "@type": "Organization", name: e.org }, { "@id": `${SITE_URL}/#person` }]
             : { "@type": "Organization", name: e.org },
         ...(e.type === "hackathon" ? { attendee: { "@id": `${SITE_URL}/#person` } } : {}),
-        ...(e.cert ? { image: `${SITE_URL}${certImage(e.cert)}` } : {}),
+        ...(e.cert || e.photos?.length
+          ? { image: [...(e.cert ? [certImage(e.cert)] : []), ...(e.photos ?? [])].map((p) => `${SITE_URL}${p}`) }
+          : {}),
+        ...(e.links?.length ? { sameAs: e.links.map((l) => l.url) } : {}),
       })),
     {
       "@type": "Person",

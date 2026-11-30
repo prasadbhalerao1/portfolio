@@ -35,6 +35,7 @@ const today = new Date().toISOString().split("T")[0];
 const image = (loc, title, caption) =>
   `\n    <image:image>\n      <image:loc>${esc(loc)}</image:loc>\n      <image:title>${esc(title)}</image:title>${caption ? `\n      <image:caption>${esc(caption)}</image:caption>` : ""}\n    </image:image>`;
 const certs = sortedEntries.filter((e) => e.cert);
+const eventPhotos = sortedEntries.flatMap((e) => (e.photos ?? []).map((src, i) => ({ e, src, i })));
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
@@ -47,12 +48,12 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
     <loc>${SITE_URL}/achievements</loc>
     <lastmod>${today}</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>${certs.map((e) => image(`${SITE_URL}${certImage(e.cert)}`, `${e.title} certificate, Prasad Bhalerao`, `${e.title} · ${e.org}`)).join("")}
+    <priority>0.8</priority>${certs.map((e) => image(`${SITE_URL}${certImage(e.cert)}`, `${e.title} certificate, Prasad Bhalerao`, `${e.title} · ${e.org}`)).join("")}${eventPhotos.map(({ e, src, i }) => image(`${SITE_URL}${src}`, `${e.title}, photo ${i + 1}, Prasad Bhalerao`, `${e.title} · ${e.when}`)).join("")}
   </url>
 </urlset>
 `;
 fs.writeFileSync(path.join(dist, "sitemap.xml"), sitemap);
-console.log(`sitemap.xml with ${certs.length} certificate images`);
+console.log(`sitemap.xml with ${certs.length} certificate images and ${eventPhotos.length} event photos`);
 
 // llms.txt (llmstxt.org): a plain-text summary AI tools can read without running JavaScript.
 const line = (s) => s.replace(/\s+/g, " ").trim();
@@ -94,7 +95,7 @@ ${groups
       `## ${g.title}\n\n${g.items
         .map((e) => {
           const meta = [e.when, e.org, e.result].filter(Boolean).join(" · ");
-          const extra = [...(e.points ?? []), e.credentialId ? `Credential ID: ${e.credentialId}` : "", e.cert ? `Certificate: ${SITE_URL}${certImage(e.cert)}` : ""].filter(Boolean);
+          const extra = [...(e.points ?? []), e.credentialId ? `Credential ID: ${e.credentialId}` : "", e.cert ? `Certificate: ${SITE_URL}${certImage(e.cert)}` : "", ...(e.links ?? []).map((l) => `${l.label}: ${l.url}`)].filter(Boolean);
           return `- **${e.title}** (${meta}): ${line(e.summary)}${extra.length ? "\n" + extra.map((x) => `  - ${x}`).join("\n") : ""}`;
         })
         .join("\n")}`,

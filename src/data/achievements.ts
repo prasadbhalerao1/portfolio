@@ -123,7 +123,7 @@ export const entries: Entry[] = [
       "Next.js, FastAPI and PostgreSQL with pgvector; row-level security for every workspace",
       "Audited, human-approved handovers: the AI proposes, people decide",
       "Top three teams won paid internship, incubation and product-development offers, and recommendation letters",
-      "Covered in the Sakal newspaper",
+      "Covered in the Sakal newspaper, 30 Nov 2026",
     ],
     links: [
       { label: "Source", url: gh("CodersInPune") },

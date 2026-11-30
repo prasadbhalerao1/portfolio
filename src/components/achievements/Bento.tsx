@@ -75,7 +75,7 @@ const EntryTile = ({ e, size, onOpen }: { e: Entry; size: Size; onOpen: () => vo
   if (photo) {
     return (
       <button type="button" onClick={onOpen} aria-label={`${e.title}, ${e.when}. Open details`} className="group relative h-full w-full overflow-hidden rounded-lg bg-paper-2 text-left">
-        <img src={photo} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]" />
+        <img src={photo} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover object-[center_30%] transition-transform duration-700 ease-out group-hover:scale-[1.04]" />
         <span className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/0" aria-hidden />
         <span className="absolute left-3 top-3">
           <Badges e={e} dark />

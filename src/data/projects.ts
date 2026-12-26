@@ -26,7 +26,7 @@ export const projects: Project[] = [
     ],
     stack: ["LangGraph", "Langfuse", "Qdrant", "FastAPI", "Next.js", "Redis"],
     repo: gh("TRACE"),
-    context: "Solo project · Oct 2026",
+    context: "Solo project · Oct – Dec 2026",
     year: "2026",
   },
   {

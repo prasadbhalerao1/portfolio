@@ -93,6 +93,27 @@ export const entries: Entry[] = [
 
   // Hackathons
   {
+    slug: "promptwars-abc-nmiet-2026",
+    title: "PromptWars × ABC NMIET",
+    org: "Google for Developers · Hack2skill · at NMIET, Pune",
+    date: "2026-12-08",
+    when: "8 Dec 2026",
+    type: "hackathon",
+    result: "Winner",
+    summary: "First of 700+ participants in a one-day solo vibe-coding hackathon. Built Sarathi, which reads a student's GitHub code and shows which skills it proves for a target role.",
+    points: [
+      "Every finding cites the repo, file and rule behind it; the AI only explains, code decides",
+      "564 automated tests; Lighthouse 100 in all four categories on mobile and desktop",
+    ],
+    photos: ["/events/promptwars-abc-nmiet-2026-1.jpg", "/events/promptwars-abc-nmiet-2026-2.jpg", "/events/promptwars-abc-nmiet-2026-3.jpg"],
+    cert: "promptwars-abc-nmiet-2026",
+    original: "/certs/originals/promptwars-abc-nmiet-2026.pdf",
+    links: [
+      { label: "Source", url: gh("roleready") },
+      { label: "Live", url: "https://roleready-web.vercel.app" },
+    ],
+  },
+  {
     slug: "hack404-2026",
     title: "Hack404",
     org: "haX.baby · online",
@@ -104,6 +125,8 @@ export const entries: Entry[] = [
       "Real HTTP 404 on every unknown path; a car radio tunes to your URL and offers a working route home",
       "TypeScript and Three.js, 86 unit tests, Lighthouse mobile 95 / 100 / 100 / 100",
     ],
+    cert: "hack404-2026",
+    original: "/certs/originals/hack404-2026.pdf",
     links: [
       { label: "Source", url: gh("mile-404") },
       { label: "Live", url: "https://midnight-cipher.cv" },
@@ -112,11 +135,15 @@ export const entries: Entry[] = [
   {
     slug: "coders-in-pune-2026",
     title: "CodersInPune Hackathon",
-    org: "Coders in Pune",
-    date: "2026-11-20",
-    when: "Nov 2026",
+    org: "HackWithPune · We Code Coders",
+    date: "2026-11-16",
+    when: "5–16 Nov 2026",
     type: "hackathon",
     result: "3rd place",
+    cert: "coders-in-pune-hackathon-2026",
+    original: "/certs/originals/coders-in-pune-hackathon-2026.pdf",
+    credentialId: "CIP-ZX36DM",
+    verifyUrl: "https://wecodecoders.in/verify/CIP-ZX36DM",
     photos: ["/events/coders-in-pune-2026-1.jpg", "/events/coders-in-pune-2026-sakal.jpg"],
     summary: "Third place of 1000+ teams; the top 50 reached the final round. Built Relay, a handover SaaS that rebuilds what a departing owner knew from GitHub, Linear and Notion.",
     points: [
@@ -127,7 +154,7 @@ export const entries: Entry[] = [
     ],
     links: [
       { label: "Source", url: gh("CodersInPune") },
-      { label: "Live", url: "https://midnight-ciphers.cv" },
+      { label: "Live", url: "https://relay-continuity-nine.vercel.app" },
     ],
   },
   {

@@ -13,13 +13,13 @@ export interface Entry {
   result?: string;
   summary: string;
   points?: string[];
-  /** Slug of an optimized image in /certs. */
+  /** Year and slug of an optimized image in /certs, e.g. "2026/hack404-2026". */
   cert?: string;
   /** Path of the original certificate file, if public. */
   original?: string;
   credentialId?: string;
   verifyUrl?: string;
-  /** Event photos in /events. */
+  /** Event photos in /events/<year>. */
   photos?: string[];
   links?: { label: string; url: string }[];
 }
@@ -43,7 +43,7 @@ export const entries: Entry[] = [
     type: "organized",
     result: "Organiser",
     summary: "Computer-networks treasure hunt across campus. I led the event and built the platform every team played on.",
-    photos: ["/events/traceroute-1.jpg", "/events/traceroute-2.jpg", "/events/traceroute-3.jpg"],
+    photos: ["/events/2026/traceroute-1.jpg", "/events/2026/traceroute-2.jpg", "/events/2026/traceroute-3.jpg"],
     points: [
       "QR check-ins, networking MCQs and riddles across 5 locations, then a rapid-fire final",
       "Unique route per team from a pool of 8; questions drawn from a 60-question bank",
@@ -63,9 +63,9 @@ export const entries: Entry[] = [
     type: "organized",
     result: "Organiser",
     summary: "Educational game design hackathon. Ran rules, judging, timeline and logistics from scratch.",
-    photos: ["/events/gamecraft-2026-1.jpg", "/events/gamecraft-2026-2.jpg"],
-    cert: "gamecraft-2026-organizer",
-    original: "/certs/originals/gamecraft-2026-organizer.pdf",
+    photos: ["/events/2026/gamecraft-2026-1.jpg", "/events/2026/gamecraft-2026-2.jpg"],
+    cert: "2026/gamecraft-2026-organizer",
+    original: "/certs/2026/originals/gamecraft-2026-organizer.pdf",
   },
   {
     slug: "innovision-2026",
@@ -76,7 +76,7 @@ export const entries: Entry[] = [
     type: "organized",
     result: "Organiser",
     summary: "Phygital treasure hunt. Teams scanned QR codes to unlock randomised paths; ran with zero errors on the day.",
-    photos: ["/events/innovision-2026-1.jpg", "/events/innovision-2026-2.jpg", "/events/innovision-2026-3.jpg", "/events/innovision-2026-4.jpg"],
+    photos: ["/events/2026/innovision-2026-1.jpg", "/events/2026/innovision-2026-2.jpg", "/events/2026/innovision-2026-3.jpg", "/events/2026/innovision-2026-4.jpg"],
     links: [{ label: "Source", url: gh("treasureHunt") }],
   },
   {
@@ -88,7 +88,7 @@ export const entries: Entry[] = [
     type: "organized",
     result: "Organising team",
     summary: "Gotham AI club's first flagship event, with talks by Bhushan Akerkar and Deepali Bhavale.",
-    photos: ["/events/gotham-ai-2025-1.jpg", "/events/gotham-ai-2025-2.jpg", "/events/gotham-ai-2025-3.jpg"],
+    photos: ["/events/2025/gotham-ai-2025-1.jpg", "/events/2025/gotham-ai-2025-2.jpg", "/events/2025/gotham-ai-2025-3.jpg"],
   },
 
   // Hackathons
@@ -105,9 +105,9 @@ export const entries: Entry[] = [
       "Every finding cites the repo, file and rule behind it; the AI only explains, code decides",
       "564 automated tests; Lighthouse 100 in all four categories on mobile and desktop",
     ],
-    photos: ["/events/promptwars-abc-nmiet-2026-1.jpg", "/events/promptwars-abc-nmiet-2026-2.jpg", "/events/promptwars-abc-nmiet-2026-3.jpg"],
-    cert: "promptwars-abc-nmiet-2026",
-    original: "/certs/originals/promptwars-abc-nmiet-2026.pdf",
+    photos: ["/events/2026/promptwars-abc-nmiet-2026-1.jpg", "/events/2026/promptwars-abc-nmiet-2026-2.jpg", "/events/2026/promptwars-abc-nmiet-2026-3.jpg"],
+    cert: "2026/promptwars-abc-nmiet-2026",
+    original: "/certs/2026/originals/promptwars-abc-nmiet-2026.pdf",
     links: [
       { label: "Source", url: gh("roleready") },
       { label: "Live", url: "https://roleready-web.vercel.app" },
@@ -125,8 +125,8 @@ export const entries: Entry[] = [
       "Real HTTP 404 on every unknown path; a car radio tunes to your URL and offers a working route home",
       "TypeScript and Three.js, 86 unit tests, Lighthouse mobile 95 / 100 / 100 / 100",
     ],
-    cert: "hack404-2026",
-    original: "/certs/originals/hack404-2026.pdf",
+    cert: "2026/hack404-2026",
+    original: "/certs/2026/originals/hack404-2026.pdf",
     links: [
       { label: "Source", url: gh("mile-404") },
       { label: "Live", url: "https://midnight-cipher.cv" },
@@ -140,11 +140,11 @@ export const entries: Entry[] = [
     when: "5–16 Nov 2026",
     type: "hackathon",
     result: "3rd place",
-    cert: "coders-in-pune-hackathon-2026",
-    original: "/certs/originals/coders-in-pune-hackathon-2026.pdf",
+    cert: "2026/coders-in-pune-hackathon-2026",
+    original: "/certs/2026/originals/coders-in-pune-hackathon-2026.pdf",
     credentialId: "CIP-ZX36DM",
     verifyUrl: "https://wecodecoders.in/verify/CIP-ZX36DM",
-    photos: ["/events/coders-in-pune-2026-1.jpg", "/events/coders-in-pune-2026-sakal.jpg"],
+    photos: ["/events/2026/coders-in-pune-2026-1.jpg", "/events/2026/coders-in-pune-2026-sakal.jpg"],
     summary: "Third place of 1000+ teams; the top 50 reached the final round. Built Relay, a handover SaaS that rebuilds what a departing owner knew from GitHub, Linear and Notion.",
     points: [
       "Next.js, FastAPI and PostgreSQL with pgvector; row-level security for every workspace",
@@ -165,8 +165,8 @@ export const entries: Entry[] = [
     when: "28 Oct 2026",
     type: "hackathon",
     summary: "One-day vibe-coding hackathon.",
-    cert: "promptwars-kick-to-tech-2026",
-    original: "/certs/originals/promptwars-kick-to-tech-2026.pdf",
+    cert: "2026/promptwars-kick-to-tech-2026",
+    original: "/certs/2026/originals/promptwars-kick-to-tech-2026.pdf",
   },
   {
     slug: "innovate-4-impact-2026",
@@ -176,8 +176,8 @@ export const entries: Entry[] = [
     when: "12 Sep 2026",
     type: "hackathon",
     summary: "AI solutions mapped to the UN Sustainable Development Goals.",
-    cert: "innovate-4-impact-ai4sdg-2026",
-    original: "/certs/originals/innovate-4-impact-ai4sdg-2026.pdf",
+    cert: "2026/innovate-4-impact-ai4sdg-2026",
+    original: "/certs/2026/originals/innovate-4-impact-ai4sdg-2026.pdf",
   },
   {
     slug: "kurukshetra-2026",
@@ -187,9 +187,9 @@ export const entries: Entry[] = [
     when: "11–12 Sep 2026",
     type: "hackathon",
     summary: "National-level 24-hour hackathon run by the college's Institution's Innovation Council.",
-    photos: ["/events/kurukshetra-2026-1.jpg", "/events/kurukshetra-2026-2.jpg"],
-    cert: "kurukshetra-hackfest-2026",
-    original: "/certs/originals/kurukshetra-hackfest-2026.pdf",
+    photos: ["/events/2026/kurukshetra-2026-1.jpg", "/events/2026/kurukshetra-2026-2.jpg"],
+    cert: "2026/kurukshetra-hackfest-2026",
+    original: "/certs/2026/originals/kurukshetra-hackfest-2026.pdf",
   },
   {
     slug: "sih-2026",
@@ -200,7 +200,7 @@ export const entries: Entry[] = [
     type: "hackathon",
     result: "Selected",
     summary: "Team of six; prototype cleared the institute round and moved to the next stage.",
-    photos: ["/events/sih-2026-1.jpg", "/events/sih-2026-2.jpg"],
+    photos: ["/events/2026/sih-2026-1.jpg", "/events/2026/sih-2026-2.jpg"],
   },
   {
     slug: "hackers-occupied-pune-2026",
@@ -211,14 +211,14 @@ export const entries: Entry[] = [
     type: "hackathon",
     result: "Winner",
     summary: "Top 25 of 250+ teams. 24-hour build of a LangGraph supply-chain disruption agent.",
-    photos: ["/events/hackers-occupied-pune-2026-1.jpg", "/events/hackers-occupied-pune-2026-2.jpg", "/events/hackers-occupied-pune-2026-3.jpg", "/events/hackers-occupied-pune-2026-4.jpg", "/events/hackers-occupied-pune-2026-5.jpg", "/events/hackers-occupied-pune-2026-6.jpg", "/events/hackers-occupied-pune-2026-7.jpg"],
+    photos: ["/events/2026/hackers-occupied-pune-2026-1.jpg", "/events/2026/hackers-occupied-pune-2026-2.jpg", "/events/2026/hackers-occupied-pune-2026-3.jpg", "/events/2026/hackers-occupied-pune-2026-4.jpg", "/events/2026/hackers-occupied-pune-2026-5.jpg", "/events/2026/hackers-occupied-pune-2026-6.jpg", "/events/2026/hackers-occupied-pune-2026-7.jpg"],
     points: [
       "Won the Content Creation track and the Open Innovation prize",
       "5th in the online round, Open Innovation problem statement",
       "Event content we shot and edited crossed 40k views",
     ],
-    cert: "hackers-occupied-pune-2026",
-    original: "/certs/originals/hackers-occupied-pune-2026.png",
+    cert: "2026/hackers-occupied-pune-2026",
+    original: "/certs/2026/originals/hackers-occupied-pune-2026.png",
     links: [
       { label: "Source", url: gh("thebigohs") },
       { label: "Live", url: "https://thebigohs-erp-sigma.vercel.app" },
@@ -233,13 +233,13 @@ export const entries: Entry[] = [
     type: "hackathon",
     result: "Finalist",
     summary: "8-hour build of an AI hiring platform: verified candidate profiles and explainable ranking.",
-    photos: ["/events/logic-loop-2026-1.jpg", "/events/logic-loop-2026-2.jpg", "/events/logic-loop-2026-3.jpg", "/events/logic-loop-2026-4.jpg", "/events/logic-loop-2026-5.jpg"],
+    photos: ["/events/2026/logic-loop-2026-1.jpg", "/events/2026/logic-loop-2026-2.jpg", "/events/2026/logic-loop-2026-3.jpg", "/events/2026/logic-loop-2026-4.jpg", "/events/2026/logic-loop-2026-5.jpg"],
     points: [
       "Talent score from commit history and code quality, not self-reported skills",
       "Natural-language candidate search and AI-run technical interviews",
     ],
-    cert: "logic-loop-hackathon-2026",
-    original: "/certs/originals/logic-loop-hackathon-2026.png",
+    cert: "2026/logic-loop-hackathon-2026",
+    original: "/certs/2026/originals/logic-loop-hackathon-2026.png",
     credentialId: "LOGIC-DDF32A",
   },
   {
@@ -250,7 +250,7 @@ export const entries: Entry[] = [
     when: "25–26 Jul 2026",
     type: "hackathon",
     summary: "Built Overwatch: an SRE agent that correlates logs, metrics and traces and explains what broke.",
-    photos: ["/events/docker-cloud-native-2026-1.jpg", "/events/docker-cloud-native-2026-2.jpg", "/events/docker-cloud-native-2026-3.jpg", "/events/docker-cloud-native-2026-4.jpg", "/events/docker-cloud-native-2026-5.jpg"],
+    photos: ["/events/2026/docker-cloud-native-2026-1.jpg", "/events/2026/docker-cloud-native-2026-2.jpg", "/events/2026/docker-cloud-native-2026-3.jpg", "/events/2026/docker-cloud-native-2026-4.jpg", "/events/2026/docker-cloud-native-2026-5.jpg"],
     points: [
       "Suggests restart or rollback, then waits for human approval before acting",
       "Prometheus, Jaeger and OpenTelemetry on Docker, learned on the day",
@@ -264,8 +264,8 @@ export const entries: Entry[] = [
     when: "22 Jul 2026",
     type: "hackathon",
     summary: "Submitted a working prototype to Google's global student challenge.",
-    cert: "google-solution-challenge-2026",
-    original: "/certs/originals/google-solution-challenge-2026.pdf",
+    cert: "2026/google-solution-challenge-2026",
+    original: "/certs/2026/originals/google-solution-challenge-2026.pdf",
     credentialId: "2026H2S07SCBWAI-P503511",
   },
   {
@@ -276,8 +276,8 @@ export const entries: Entry[] = [
     when: "Jun 2026",
     type: "hackathon",
     summary: "ISRO's national space-tech hackathon; 15,000+ teams submitted solutions.",
-    cert: "bharatiya-antariksh-hackathon-2026",
-    original: "/certs/originals/bharatiya-antariksh-hackathon-2026.pdf",
+    cert: "2026/bharatiya-antariksh-hackathon-2026",
+    original: "/certs/2026/originals/bharatiya-antariksh-hackathon-2026.pdf",
     credentialId: "2026H2S06BAH-P02877",
   },
   {
@@ -288,9 +288,9 @@ export const entries: Entry[] = [
     when: "16–17 Mar 2026",
     type: "hackathon",
     summary: "National-level AI symposium and hackathon; 600+ teams.",
-    photos: ["/events/vit-ai-symposium-2026-1.jpg"],
-    cert: "vit-ai-symposium-2026",
-    original: "/certs/originals/vit-ai-symposium-2026.png",
+    photos: ["/events/2026/vit-ai-symposium-2026-1.jpg"],
+    cert: "2026/vit-ai-symposium-2026",
+    original: "/certs/2026/originals/vit-ai-symposium-2026.png",
   },
   {
     slug: "techneeti",
@@ -300,8 +300,8 @@ export const entries: Entry[] = [
     when: "18–19 Aug 2025",
     type: "hackathon",
     summary: "State-level 24-hour hackathon and coding contest.",
-    cert: "techneeti-hackathon",
-    original: "/certs/originals/techneeti-hackathon.png",
+    cert: "2025/techneeti-hackathon",
+    original: "/certs/2025/originals/techneeti-hackathon.png",
   },
 
   // Courses & internships
@@ -313,8 +313,8 @@ export const entries: Entry[] = [
     when: "2026",
     type: "learning",
     summary: "Full-stack cohort. Built a Turborepo + tRPC monorepo and a mini v0 (AI UI generator).",
-    cert: "chaicode-web-dev-cohort-2026",
-    original: "/certs/originals/chaicode-web-dev-cohort-2026.pdf",
+    cert: "2026/chaicode-web-dev-cohort-2026",
+    original: "/certs/2026/originals/chaicode-web-dev-cohort-2026.pdf",
     credentialId: "11592771-250927",
     verifyUrl: "https://courses.chaicode.com/learn/certificate/11592771-250927",
   },
@@ -326,7 +326,7 @@ export const entries: Entry[] = [
     when: "1–30 Jun 2026",
     type: "learning",
     summary: "Shipped two live apps: an e-commerce store and a social app, both with real-time features.",
-    cert: "codealpha-full-stack-internship-2026",
+    cert: "2026/codealpha-full-stack-internship-2026",
     links: [
       { label: "Nexus", url: "https://e-commerse-nexus.vercel.app" },
       { label: "RUNTIME", url: "https://runtime-dev.vercel.app" },
@@ -341,8 +341,8 @@ export const entries: Entry[] = [
     type: "learning",
     result: "8 weeks",
     summary: "8-week MERN internship under the Ministry of Education's internship portal.",
-    cert: "aicte-eduskills-mern-internship-2026",
-    original: "/certs/originals/aicte-eduskills-mern-internship-2026.pdf",
+    cert: "2026/aicte-eduskills-mern-internship-2026",
+    original: "/certs/2026/originals/aicte-eduskills-mern-internship-2026.pdf",
     credentialId: "492d9ad802aba881ec90",
   },
   {
@@ -354,7 +354,7 @@ export const entries: Entry[] = [
     type: "learning",
     result: "Contributor",
     summary: "Selected as an open-source contributor.",
-    cert: "gssoc-2026-contributor",
+    cert: "2026/gssoc-2026-contributor",
   },
   {
     slug: "udemy-web-development",
@@ -365,8 +365,8 @@ export const entries: Entry[] = [
     type: "learning",
     result: "100 hours",
     summary: "Full web development course.",
-    cert: "udemy-complete-web-development",
-    original: "/certs/originals/udemy-complete-web-development.jpg",
+    cert: "2026/udemy-complete-web-development",
+    original: "/certs/2026/originals/udemy-complete-web-development.jpg",
   },
   {
     slug: "eduskills-python-full-stack",
@@ -376,7 +376,7 @@ export const entries: Entry[] = [
     when: "Dec 2025",
     type: "learning",
     summary: "Python and Django web development program.",
-    cert: "eduskills-python-full-stack",
+    cert: "2025/eduskills-python-full-stack",
   },
   {
     slug: "red-hat-rh124",
@@ -387,8 +387,8 @@ export const entries: Entry[] = [
     type: "learning",
     result: "40 hours",
     summary: "Linux system administration fundamentals.",
-    cert: "red-hat-rh124",
-    original: "/certs/originals/red-hat-rh124.png",
+    cert: "2025/red-hat-rh124",
+    original: "/certs/2025/originals/red-hat-rh124.png",
   },
   {
     slug: "scalar-llama-architecture",
@@ -398,8 +398,8 @@ export const entries: Entry[] = [
     when: "Sep 2025",
     type: "learning",
     summary: "Workshop on the LLaMA transformer architecture.",
-    cert: "scalar-llama-architecture",
-    original: "/certs/originals/scalar-llama-architecture.png",
+    cert: "2025/scalar-llama-architecture",
+    original: "/certs/2025/originals/scalar-llama-architecture.png",
   },
   {
     slug: "simplilearn-prompt-engineering",
@@ -410,8 +410,8 @@ export const entries: Entry[] = [
     type: "learning",
     credentialId: "8618341",
     summary: "Prompting techniques for AI-assisted coding.",
-    cert: "simplilearn-prompt-engineering-copilot",
-    original: "/certs/originals/simplilearn-prompt-engineering-copilot.png",
+    cert: "2025/simplilearn-prompt-engineering-copilot",
+    original: "/certs/2025/originals/simplilearn-prompt-engineering-copilot.png",
   },
   {
     slug: "scalar-react-bootcamp",
@@ -421,8 +421,8 @@ export const entries: Entry[] = [
     when: "Oct 2025",
     type: "learning",
     summary: "React fundamentals bootcamp.",
-    cert: "scalar-react-bootcamp",
-    original: "/certs/originals/scalar-react-bootcamp.png",
+    cert: "2025/scalar-react-bootcamp",
+    original: "/certs/2025/originals/scalar-react-bootcamp.png",
   },
   {
     slug: "freedom-with-ai",
@@ -432,15 +432,15 @@ export const entries: Entry[] = [
     when: "Feb 2026",
     type: "learning",
     summary: "Applied AI tools for everyday work.",
-    cert: "freedom-with-ai-masterclass",
-    original: "/certs/originals/freedom-with-ai-masterclass.png",
+    cert: "2026/freedom-with-ai-masterclass",
+    original: "/certs/2026/originals/freedom-with-ai-masterclass.png",
   },
 ];
 
 export const sortedEntries = [...entries].sort((a, b) => b.date.localeCompare(a.date));
 
 export const certImage = (slug: string) => `/certs/${slug}.jpg`;
-export const certThumb = (slug: string) => `/certs/thumb/${slug}.jpg`;
+export const certThumb = (slug: string) => `/certs/${slug.replace("/", "/thumb/")}.jpg`;
 
 /** True for outcomes worth highlighting (wins, finals, selections). */
 export const isHighlight = (result?: string) => !!result && /^(winner|finalist|selected|top \d|\d(st|nd|rd|th) place)/i.test(result);

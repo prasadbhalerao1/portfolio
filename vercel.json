@@ -1,6 +1,93 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/events/gotham-ai-2025-1.jpg",
+      "destination": "/events/2025/gotham-ai-2025-1.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/events/gotham-ai-2025-2.jpg",
+      "destination": "/events/2025/gotham-ai-2025-2.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/events/gotham-ai-2025-3.jpg",
+      "destination": "/events/2025/gotham-ai-2025-3.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/certs/techneeti-hackathon.jpg",
+      "destination": "/certs/2025/techneeti-hackathon.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/certs/originals/techneeti-hackathon.png",
+      "destination": "/certs/2025/originals/techneeti-hackathon.png",
+      "permanent": true
+    },
+    {
+      "source": "/certs/eduskills-python-full-stack.jpg",
+      "destination": "/certs/2025/eduskills-python-full-stack.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/certs/red-hat-rh124.jpg",
+      "destination": "/certs/2025/red-hat-rh124.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/certs/originals/red-hat-rh124.png",
+      "destination": "/certs/2025/originals/red-hat-rh124.png",
+      "permanent": true
+    },
+    {
+      "source": "/certs/scalar-llama-architecture.jpg",
+      "destination": "/certs/2025/scalar-llama-architecture.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/certs/originals/scalar-llama-architecture.png",
+      "destination": "/certs/2025/originals/scalar-llama-architecture.png",
+      "permanent": true
+    },
+    {
+      "source": "/certs/simplilearn-prompt-engineering-copilot.jpg",
+      "destination": "/certs/2025/simplilearn-prompt-engineering-copilot.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/certs/originals/simplilearn-prompt-engineering-copilot.png",
+      "destination": "/certs/2025/originals/simplilearn-prompt-engineering-copilot.png",
+      "permanent": true
+    },
+    {
+      "source": "/certs/scalar-react-bootcamp.jpg",
+      "destination": "/certs/2025/scalar-react-bootcamp.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/certs/originals/scalar-react-bootcamp.png",
+      "destination": "/certs/2025/originals/scalar-react-bootcamp.png",
+      "permanent": true
+    },
+    {
+      "source": "/certs/originals/:file",
+      "destination": "/certs/2026/originals/:file",
+      "permanent": true
+    },
+    {
+      "source": "/certs/:file",
+      "destination": "/certs/2026/:file",
+      "permanent": true
+    },
+    {
+      "source": "/events/:file",
+      "destination": "/events/2026/:file",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

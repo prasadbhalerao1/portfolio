@@ -24,9 +24,9 @@ Everything on the site comes from `src/data/`:
 
 Achievements: add an object to `entries` with a unique `slug`. Optional fields:
 
-- `cert`: slug of an image in `public/certs/` (full size) and `public/certs/thumb/` (≈640px)
-- `original`: link to the original PDF/PNG in `public/certs/originals/`
-- `photos`: paths in `public/events/`
+- `cert`: `<year>/<slug>` of an image in `public/certs/<year>/` (full size) and `public/certs/<year>/thumb/` (≈640px)
+- `original`: link to the original PDF/PNG in `public/certs/<year>/originals/`
+- `photos`: paths in `public/events/<year>/`
 - `result`: one or two words (`Winner`, `Finalist`, `3rd place`, `Selected`, `Organiser`). Wins, places, finals and selections are highlighted.
 - `links`: `{ label, url }` pairs shown under the entry (source, live demo)
 - `credentialId` / `verifyUrl`: shown with the certificate and added to structured data

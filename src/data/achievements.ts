@@ -318,6 +318,39 @@ export const entries: Entry[] = [
 
   // Courses & internships
   {
+    slug: "aws-restart-2026",
+    title: "AWS re/Start Graduate",
+    org: "Amazon Web Services",
+    date: "2026-12-23",
+    when: "Dec 2026",
+    type: "learning",
+    summary: "AWS cloud training programme covering cloud computing and core AWS services.",
+    cert: "2026/aws-restart-graduate-2026",
+    verifyUrl: "https://www.credly.com/badges/d441ccdb-2c65-4b89-86cf-8b3875941ff5",
+  },
+  {
+    slug: "red-hat-ad183",
+    title: "Red Hat Application Development I: Java EE (AD183)",
+    org: "Red Hat Academy",
+    date: "2026-10-24",
+    when: "Oct 2026",
+    type: "learning",
+    summary: "Building applications with Java Enterprise Edition.",
+    cert: "2026/red-hat-ad183",
+    verifyUrl: "https://www.credly.com/badges/5958b4d2-cbe1-4ade-a135-8dd8bc5ed5e9",
+  },
+  {
+    slug: "ibm-getting-started-ai",
+    title: "Getting Started with Artificial Intelligence",
+    org: "IBM SkillsBuild",
+    date: "2026-07-24",
+    when: "Jul 2026",
+    type: "learning",
+    summary: "Machine learning basics, generative AI and prompt tuning.",
+    cert: "2026/ibm-getting-started-ai",
+    verifyUrl: "https://www.credly.com/badges/20a4465a-ec5d-4c54-a35c-9d86b02bfd3d",
+  },
+  {
     slug: "chaicode-web-dev-cohort-2026",
     title: "Web Dev Cohort 2026",
     org: "ChaiCode · Hitesh Choudhary & Piyush Garg",
@@ -401,6 +434,7 @@ export const entries: Entry[] = [
     summary: "Linux system administration fundamentals.",
     cert: "2025/red-hat-rh124",
     original: "/certs/2025/originals/red-hat-rh124.png",
+    verifyUrl: "https://www.credly.com/badges/f0ab7724-5427-4ca8-aaa4-bb1e0c79f3c0",
   },
   {
     slug: "scalar-llama-architecture",

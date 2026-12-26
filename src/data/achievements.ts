@@ -110,7 +110,7 @@ export const entries: Entry[] = [
     when: "8 Dec 2026",
     type: "hackathon",
     result: "Winner",
-    summary: "First of 700+ participants in a one-day solo vibe-coding hackathon. Built Sarathi, which shows students which job skills their GitHub code really proves and what to build next.",
+    summary: "First of 700+ participants in a one-day solo hackathon. Built Sarathi, which shows students which job skills their GitHub code really proves and what to build next.",
     points: [
       "Cites the exact file and rule behind every skill, then builds a roadmap and checks the finished project",
       "Lighthouse 100 in all four categories on mobile and desktop, 0 axe accessibility violations",
@@ -176,7 +176,7 @@ export const entries: Entry[] = [
     date: "2026-10-28",
     when: "28 Oct 2026",
     type: "hackathon",
-    summary: "One-day vibe-coding hackathon.",
+    summary: "One-day AI prototype hackathon.",
     cert: "2026/promptwars-kick-to-tech-2026",
     original: "/certs/2026/originals/promptwars-kick-to-tech-2026.pdf",
   },

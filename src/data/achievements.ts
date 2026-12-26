@@ -93,6 +93,16 @@ export const entries: Entry[] = [
 
   // Hackathons
   {
+    slug: "kug-pune-2026",
+    title: "KUG Pune Hackathon",
+    org: "Kotlin User Group Pune",
+    date: "2026-12-12",
+    when: "12 Dec 2026",
+    type: "hackathon",
+    result: "Winner",
+    summary: "Won from a field of 300+ participants. Final round held on 12 December.",
+  },
+  {
     slug: "promptwars-abc-nmiet-2026",
     title: "PromptWars × ABC NMIET",
     org: "Google for Developers · Hack2skill · at NMIET, Pune",

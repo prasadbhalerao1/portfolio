@@ -47,11 +47,12 @@ export const projects: Project[] = [
   {
     slug: "sarathi",
     title: "Sarathi",
-    tagline: "Placement guide that reads a student's GitHub code and shows which skills it proves. Winner at PromptWars × ABC NMIET.",
+    tagline: "Shows engineering students which job skills their GitHub code really proves, and what to build next. Winner at PromptWars × ABC NMIET.",
     points: [
-      "Cites the repo, file and rule behind every finding; résumé claims stay marked as claims",
-      "Builds a roadmap in prerequisite order, then checks the finished project against acceptance criteria",
-      "Rules decide, Gemini only explains; 564 automated tests, Lighthouse 100 across the board",
+      "Reads public repos and cites the exact file and rule behind every skill; a résumé claim never counts as proof",
+      "Turns the gaps into a week-by-week roadmap and a project, then Proof Check verifies the finished repo",
+      "Plain code makes every decision; Gemini only explains it, traced in Langfuse",
+      "Lighthouse 100 in all four categories, 0 axe accessibility violations, Mozilla Observatory A+, 564 tests",
     ],
     stack: ["React", "TypeScript", "Hono", "Zod", "Gemini", "Langfuse"],
     repo: gh("roleready"),

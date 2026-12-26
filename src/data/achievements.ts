@@ -318,6 +318,28 @@ export const entries: Entry[] = [
 
   // Courses & internships
   {
+    slug: "microsoft-azure-ai-fundamentals",
+    title: "Microsoft Certified: Azure AI Fundamentals (AI-901)",
+    org: "Microsoft",
+    date: "2026-11-20",
+    when: "Nov 2026",
+    type: "learning",
+    summary: "AI, generative AI and machine learning fundamentals, and building AI solutions on Azure.",
+    cert: "2026/microsoft-azure-ai-fundamentals",
+    verifyUrl: "https://www.credly.com/badges/9b829361-0b1d-4d84-9091-aae6bc216184",
+  },
+  {
+    slug: "mongodb-overview",
+    title: "MongoDB Overview: Core Concepts and Architecture",
+    org: "MongoDB",
+    date: "2026-03-08",
+    when: "Mar 2026",
+    type: "learning",
+    summary: "MongoDB's document model, schema design and distributed architecture.",
+    cert: "2026/mongodb-overview",
+    verifyUrl: "https://www.credly.com/badges/a141d6e8-9143-4e15-a0be-9639019ef40e",
+  },
+  {
     slug: "aws-restart-2026",
     title: "AWS re/Start Graduate",
     org: "Amazon Web Services",

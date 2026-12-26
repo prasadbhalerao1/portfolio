@@ -96,7 +96,7 @@ const EntryTile = ({ e, size, onOpen }: { e: Entry; size: Size; onOpen: () => vo
     );
   }
 
-  // Certificate-only tiles: thumbnail on paper, text below.
+  // Tiles without photos: certificate thumbnail and text, or the summary when there is no certificate yet.
   return (
     <button type="button" onClick={onOpen} aria-label={`${e.title}, ${e.when}. Open details`} className={cn(
         "group flex h-full w-full overflow-hidden rounded-lg border border-line bg-paper-2/60 p-3 text-left transition-colors hover:border-ink/40",
@@ -111,6 +111,7 @@ const EntryTile = ({ e, size, onOpen }: { e: Entry; size: Size; onOpen: () => vo
         {e.result && <span className={cn("mb-1 block font-mono text-[0.625rem] uppercase tracking-wider", win ? "text-accent" : "text-ink-2")}>{e.result}</span>}
         <span className="line-clamp-2 block font-medium leading-snug transition-colors group-hover:text-accent">{e.title}</span>
         <span className="mt-1 block font-mono text-[0.6875rem] text-ink-2">{e.when}</span>
+        {!e.cert && <span className="mt-3 line-clamp-3 block text-sm leading-relaxed text-ink-2">{e.summary}</span>}
       </span>
     </button>
   );

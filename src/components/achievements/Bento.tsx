@@ -75,8 +75,8 @@ const EntryTile = ({ e, size, onOpen }: { e: Entry; size: Size; onOpen: () => vo
   if (photo) {
     return (
       <button type="button" onClick={onOpen} aria-label={`${e.title}, ${e.when}. Open details`} className="group relative h-full w-full overflow-hidden rounded-lg bg-paper-2 text-left">
-        <img src={photo} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover object-[center_30%] transition-transform duration-700 ease-out group-hover:scale-[1.04]" />
-        <span className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/0" aria-hidden />
+        <img src={photo} alt="" loading="lazy" className={cn("absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]", size === "hero" ? "object-[center_42%]" : "object-[center_30%]")} />
+        <span className={cn("absolute inset-x-0 bottom-0 bg-gradient-to-t to-black/0", size === "hero" ? "h-1/2 from-black/95 via-black/75" : "h-full from-black/85 via-black/35")} aria-hidden />
         <span className="absolute left-3 top-3">
           <Badges e={e} dark />
         </span>
@@ -86,11 +86,10 @@ const EntryTile = ({ e, size, onOpen }: { e: Entry; size: Size; onOpen: () => vo
               {e.result}
             </span>
           )}
-          <span className={cn("block font-serif leading-[1.05]", size === "hero" ? "text-3xl md:text-[2.6rem]" : "text-2xl")}>{e.title}</span>
+          <span className={cn("block font-serif leading-[1.05]", size === "hero" ? "text-2xl md:text-3xl" : "text-2xl")}>{e.title}</span>
           <span className="mt-1.5 block font-mono text-[0.6875rem] text-white/75">
             {e.when} · {e.org}
           </span>
-          {size === "hero" && <span className="mt-3 hidden max-w-[46ch] text-[0.9375rem] leading-relaxed text-white/90 md:block">{e.summary}</span>}
         </span>
       </button>
     );

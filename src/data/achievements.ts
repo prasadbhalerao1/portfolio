@@ -115,7 +115,7 @@ export const entries: Entry[] = [
       "Every finding cites the repo, file and rule behind it; the AI only explains, code decides",
       "564 automated tests; Lighthouse 100 in all four categories on mobile and desktop",
     ],
-    photos: ["/events/2026/promptwars-abc-nmiet-2026-1.jpg", "/events/2026/promptwars-abc-nmiet-2026-2.jpg", "/events/2026/promptwars-abc-nmiet-2026-3.jpg"],
+    photos: ["/events/2026/promptwars-abc-nmiet-2026-3.jpg", "/events/2026/promptwars-abc-nmiet-2026-1.jpg", "/events/2026/promptwars-abc-nmiet-2026-2.jpg"],
     cert: "2026/promptwars-abc-nmiet-2026",
     original: "/certs/2026/originals/promptwars-abc-nmiet-2026.pdf",
     links: [

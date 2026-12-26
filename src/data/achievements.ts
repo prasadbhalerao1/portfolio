@@ -265,7 +265,7 @@ export const entries: Entry[] = [
     photos: ["/events/2026/docker-cloud-native-2026-1.jpg", "/events/2026/docker-cloud-native-2026-2.jpg", "/events/2026/docker-cloud-native-2026-3.jpg", "/events/2026/docker-cloud-native-2026-4.jpg", "/events/2026/docker-cloud-native-2026-5.jpg"],
     points: [
       "Suggests restart or rollback, then waits for human approval before acting",
-      "Prometheus, Jaeger and OpenTelemetry on Docker, learned on the day",
+      "Full observability stack with Prometheus, Jaeger and OpenTelemetry, running on Docker",
     ],
   },
   {

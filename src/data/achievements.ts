@@ -99,8 +99,8 @@ export const entries: Entry[] = [
     date: "2026-12-12",
     when: "12 Dec 2026",
     type: "hackathon",
-    result: "Winner",
-    summary: "Won from a field of 300+ participants. Final round held on 12 December.",
+    result: "2nd place",
+    summary: "Second place in a field of 300+ participants. Final round held on 12 December.",
   },
   {
     slug: "promptwars-abc-nmiet-2026",

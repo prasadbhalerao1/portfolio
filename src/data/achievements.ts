@@ -133,7 +133,7 @@ export const entries: Entry[] = [
     summary: "24-hour online hackathon with 15,000+ registrations: build a 404 page. We built Hollow Mile, a drivable 3D haunted town where every broken URL is a road.",
     points: [
       "Real HTTP 404 on every unknown path; a car radio tunes to your URL and offers a working route home",
-      "TypeScript and Three.js, 86 unit tests, Lighthouse mobile 95 / 100 / 100 / 100",
+      "Built with TypeScript and Three.js, with 86 unit tests",
     ],
     cert: "2026/hack404-2026",
     original: "/certs/2026/originals/hack404-2026.pdf",
